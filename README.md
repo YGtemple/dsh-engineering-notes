@@ -1,41 +1,20 @@
-<div align="right">
+# 我的 DSH 工程实战笔记
 
-**[English](README.md)** · [简体中文](README.zh-CN.md)
+我把接入 DSH 和外部服务时遇到的问题写成笔记，尽量留下症状、定位过程、原因和验证办法，方便下次排查时直接对照。
 
-</div>
+## 从这里开始
 
-# dsh-engineering-notes
+| 文件或目录 | 内容 |
+| --- | --- |
+| [docs/deployment-notes.md](docs/deployment-notes.md) | 部署过程与注意事项 |
+| [docs/international-chat-400.md](docs/international-chat-400.md) | 国际站聊天请求 400 排查 |
+| [docs/trae-api-integration.md](docs/trae-api-integration.md) | Trae API 接入记录 |
+| [docs/windows-install-repair.md](docs/windows-install-repair.md) | Windows 安装修复 |
 
-Field notes from integrating third-party providers with DeepSeek Harness — transport-level debugging, plugin architecture, and Windows deployment repair.
+## 使用方法
 
-<sub>Markdown · engineering notes</sub>
+按自己遇到的症状选择对应文档，先核对版本、运行环境和请求条件，再尝试文中的处理方式。可结合我的 [路由项目](https://github.com/YGtemple/dsh-multi-router-intl) 阅读。
 
----
+## 当前状态
 
-## What is in here
-
-Notes taken while making external providers work inside DeepSeek Harness. Three areas:
-
-| Area | What it covers |
-|---|---|
-| Transport debugging | where requests fail between client and provider, and how to tell which layer is at fault |
-| Plugin architecture | how the plugin surface is structured, and what a provider integration has to conform to |
-| Windows deployment repair | fixing installs that fail on Windows for environment rather than code reasons |
-
-## Why write it down
-
-Integrating a provider looks like configuration work. It is not — most failures are at the transport or environment layer, and the error messages point at the wrong place. Recording what the actual cause was, per symptom, saves the next integration from re-deriving it.
-
-## Format
-
-Each note follows the same shape: symptom, what it looked like, the actual cause, and how to confirm it. That last part matters — a fix you cannot verify is a guess.
-
-## Related
-
-- [agent-debug-notes](https://github.com/YGtemple/agent-debug-notes) — debugging notes from agent sessions
-- [dsh-multi-router-intl](https://github.com/YGtemple/dsh-multi-router-intl) — the router this work fed into
-- [Profile](https://github.com/YGtemple) — all projects
-
-## License
-
-MIT
+这些记录来自具体环境和当时的接口行为。我会保留问题背景，避免把一次修复写成所有版本都适用的结论。
